@@ -1,4 +1,1 @@
 Welcome to the jh wiki!
-nMsOuBR9563jr37uhttb1fuXbVYCQZRXuejqQYZ1
-rALktbRNGMS9VnlJGFgBGhlB1Lq0JrCUEznr3rYN
-ZPCJJFBonLEM0iP236Wxr2gLKLXUyVuN7FndaIzW
