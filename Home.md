@@ -1,2 +1,4 @@
 Welcome to the jh wiki!
-curl -s https://www.parse.com/downloads/cloud_code/installer.sh | sudo /bin/bash
+nMsOuBR9563jr37uhttb1fuXbVYCQZRXuejqQYZ1
+rALktbRNGMS9VnlJGFgBGhlB1Lq0JrCUEznr3rYN
+ZPCJJFBonLEM0iP236Wxr2gLKLXUyVuN7FndaIzW
